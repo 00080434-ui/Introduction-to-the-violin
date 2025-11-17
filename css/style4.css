@@ -1,0 +1,75 @@
+body{
+		font-family:sans-serif;
+			background-color:pink;
+			padding:20px;
+				}
+				
+		h1{
+			color:#003366;
+			text-align:center;
+			text-transform:uppercase;
+			background-color:purple
+			}
+			
+			h2{ color:green;
+			text-align:center;
+			}
+			
+			h3{color:green;
+			text-align:center;
+			}
+			
+			h4{color:green;
+			text-align:center;
+			}
+			p{
+			color:black;
+			text-align:center;
+			font-size:24px;
+			font-family:Verdana;
+			}
+			body{
+			color:purple;
+			text-align:left;
+			font-size:24px;
+			image-align:center
+			}
+			
+		table{
+				width:90%;
+				margin-left:auto;
+				margin-right:auto;
+				background-color:white;
+				border-collapse:collapse;
+				}
+				
+		th,td{ 
+				border:1px solid black;
+				padding: 20px;
+				text-align:left;
+			}
+			
+		thead th{
+					color:white;
+					background-color:#0066cc;
+					text-transform:uppercase;
+					text-align:center;
+					}
+					
+		tbody tr:nth-child(even){
+									background-color:#f9f9f9;
+									}
+									
+		tbody tr:hover{ 
+						background-color:#e6f0ff;
+						}
+						
+		table img{
+			width:200px; 
+			height:200px;
+			border-radius:100%;
+			object-fit:cover;
+				}
+				
+				
+			
